@@ -28,5 +28,5 @@ INSERT INTO TABLE IDENTIFIER(catalog || '.' || schema || '.tutorial_databricks_p
     AND usage.usage_date <
       :data_interval_end
   GROUP BY
-    usage.billing_origin_product,
+    usage.billing_origin_product ,
     usage.usage_date
