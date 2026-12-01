@@ -1,0 +1,31 @@
+{
+  "domain_name": "sales",
+  "workspace_url": "https://azuredatabricks.net",
+  "catalog_name": "sales_prod",
+  "schemas": [
+    {
+      "name": "raw_sales",
+      "comment": "Ingested raw sales data",
+      "access_groups": [
+        {
+          "group_name": "grp-sales-data-engineers",
+          "privileges": ["ALL_PRIVILEGES"]
+        },
+        {
+          "group_name": "grp-sales-analysts",
+          "privileges": ["USE_SCHEMA", "SELECT"]
+        }
+      ]
+    },
+    {
+      "name": "curated_sales",
+      "comment": "Cleaned and aggregated reporting tables",
+      "access_groups": [
+        {
+          "group_name": "grp-sales-analysts",
+          "privileges": ["USE_SCHEMA", "SELECT"]
+        }
+      ]
+    }
+  ]
+}
